@@ -1,0 +1,20 @@
+services:
+  servidor:
+    build: ./server
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./modelo.pkl:/app/modelo.pkl:ro
+      - ./pipeline.py:/app/pipeline.py:ro
+      - ./server/main.py:/app/main.py:ro
+      - ./data/dataset_vosk.csv:/app/dataset_vosk.csv
+      - ./feedback_pendiente.csv:/app/feedback_pendiente.csv
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s

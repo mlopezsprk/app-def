@@ -1,0 +1,7 @@
+fastapi==0.111.0
+uvicorn==0.29.0
+vosk==0.3.45
+sentence-transformers==5.4.1
+scikit-learn==1.8.0
+numpy==2.4.4
+python-multipart==0.0.9

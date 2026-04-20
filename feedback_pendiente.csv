@@ -1,0 +1,22 @@
+oracion,etiqueta,importe,etiqueta_original,correcto
+hoy me han ingresado quinientos euros,ingreso,500.0,,True
+he pagado cincuenta euros de spotify,gasto,50.0,,True
+hoy me he gastado cincuenta euros en el gimnasio,gasto,50.0,,True
+me han ingreso cincuenta euros de un viso y quinientos euros de la nómina,ingreso,550.0,ingreso,False
+fueron como treinta euros más o menos,gasto,30.0,,True
+ingrese cien,ingreso,100.0,,True
+hoy me han pasado cincuenta euros,ingreso,50.0,,True
+se me han ido otros treinta,gasto,30.0,ingreso,False
+he cobrado doscientos,ingreso,200.0,gasto,False
+me han transferido tres mil setecientos treinta y cinco euros de un premio de concurso recientemente,ingreso,3735.0,,True
+hoy cobré ochenta y seis euros por un encargo de programación,ingreso,86.0,,True
+hoy percibí dos mil quinientos cincuenta y nueve euros por una asesoría,ingreso,2559.0,,True
+avon en mil novecientos noventa y dos con setenta y cinco euros de una reparación,gasto,1992.75,,True
+se fueron trescientos diecisiete,gasto,317.0,,True
+desembolse seiscientos ochenta y,gasto,680.0,,True
+gasté mil setecientos,gasto,1700.0,,True
+ingresé mil ochocientos quince,ingreso,1815.0,,True
+cobre mil treinta y cuatro con sesenta y nueve euros por una herencia,ingreso,1034.69,,True
+ayer se me ingresaron doscientos ochenta y seis euros de la devolución del seguro,ingreso,286.0,,True
+me ingresaron cuatro,ingreso,4.0,,True
+pagué ciento ochenta,gasto,180.0,,True

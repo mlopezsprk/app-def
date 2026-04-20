@@ -1,0 +1,24 @@
+oracion,etiqueta,importe,etiqueta_original,correcto
+han ingresado quinientos euros,ingreso,500.0,,True
+el gimnasio me ha costado cincuenta euros pero me han ingresado quinientos,ingreso,450.0,gasto,False
+hoy me he gastado como treinta euros en comida,gasto,30.0,,True
+me han devuelto doce euros de amazon y,ingreso,12.0,gasto,False
+me he pillado un café por doce con veinte,gasto,12.2,gasto,False
+recibí trescientos euros por un trabajo pero,ingreso,300.0,,True
+me gasté setenta en ropa,gasto,70.0,,True
+me gasté veinte centenar,gasto,20.0,,True
+he tenido un gasto de doscientos euros en el alquiler sesenta en comida,gasto,260.0,gasto,False
+me ingresaron cien euros de una devolución,ingreso,100.0,,True
+me cobraron veinticinco euros del internet nueve con noventa y nueve de netflix y,gasto,34.99,gasto,False
+pagué quince euros en comida,gasto,15.0,,True
+ingresaron quinientos euros y me gasté cien euros en comprar varias,ingreso,400.0,ingreso,False
+he cobrado de los alquileres a quinientos euros,ingreso,500.0,,True
+vale hoy entre el súper que han sido unos cuarenta y cinco euros,gasto,45.0,gasto,False
+un café de dos con cincuenta y una tontería de cinco euros se me ha ido bastante aunque,gasto,7.5,gasto,False
+me han pasado veinte euros por bizum,ingreso,20.0,,True
+hoy me paro de gastar primero veinte euros en comida,gasto,20.0,,True
+quince transporte y,gasto,15.0,ingreso,False
+otros cincuenta en ropa aunque bueno me han devuelto de diez euros,gasto,40.0,ingreso,False
+me ingresaron doscientos euros,ingreso,200.0,,True
+me ingresaron doscientos euros,ingreso,200.0,,True
+tuve gastos de veinticinco euros en comida diez euros en café y unos cuarenta euros en otras cosas,gasto,75.0,gasto,False
